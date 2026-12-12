@@ -1,5 +1,9 @@
 # Painel E-Commerce & Macroeconomia Brasil
 
+[Ver prioridades de entrega](https://balchuna.github.io/painel-ecommerce-macro-br/#p5) · [English](https://balchuna.github.io/painel-ecommerce-macro-br/?lang=en#p5)
+
+A quinta aba do painel web compara volume e taxa de atraso por UF ou categoria principal. Na base histórica, SP, RJ e MG concentram os maiores volumes. Dos 96.478 pedidos entregues, 6.534 atrasaram e oito não têm prazo aferível. O ranking por taxa exige ao menos cem prazos válidos. A diferença de nota é descritiva. Recrie os agregados após a limpeza com `python scripts/prioridades.py`. O PBIP mantém quatro páginas.
+
 Painel analítico em **Power BI (PBIP)** e **painel web interativo bilíngue (PT/EN)** que cruza **99.441 pedidos reais** do conjunto público da **Olist** (2016–2018) com séries oficiais das APIs públicas do **Banco Central do Brasil (SGS)** (IPCA, Selic e Dólar PTAX) e do **IBGE** (Localidades e População por UF).
 
 **Painel web interativo (GitHub Pages):** [balchuna.github.io/painel-ecommerce-macro-br](https://balchuna.github.io/painel-ecommerce-macro-br/)

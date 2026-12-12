@@ -20,6 +20,7 @@
       <button type="button" class="aba" role="tab" id="tab-p2" aria-controls="p2" aria-selected="false" data-page="p2"><span class="aba-num">02</span><span data-i18n="tab.p2">Logística e SLA</span></button>
       <button type="button" class="aba" role="tab" id="tab-p3" aria-controls="p3" aria-selected="false" data-page="p3"><span class="aba-num">03</span><span data-i18n="tab.p3">Comercial e coorte</span></button>
       <button type="button" class="aba" role="tab" id="tab-p4" aria-controls="p4" aria-selected="false" data-page="p4"><span class="aba-num">04</span><span data-i18n="tab.p4">Qualidade e linhagem</span></button>
+      <button type="button" class="aba" role="tab" id="tab-p5" aria-controls="p5" aria-selected="false" data-page="p5"><span class="aba-num">05</span><span data-i18n="tab.p5">Prioridades</span></button>
     </nav>
     <div class="barra-ctl">
       <div class="seg" role="group" aria-label="Tema" id="ctl-tema">
@@ -58,6 +59,7 @@
     <section class="painel-pagina" id="p3" role="tabpanel" aria-labelledby="tab-p3" hidden></section>
     <section class="painel-pagina" id="p4" role="tabpanel" aria-labelledby="tab-p4" hidden></section>
 
+    <section class="painel-pagina" id="p5" role="tabpanel" aria-labelledby="tab-p5" hidden></section>
     <footer class="rodape">
       <p id="fonte">Fonte: Olist (CC BY-NC-SA 4.0), IBGE e BCB/SGS. Valores reais em R$ de out/2018, deflacionados pelo IPCA. Só pedidos entregues com data válida.</p>
       <p class="rodape-dir"><span id="assinatura">Rafael Balchuna</span> · <a href="https://github.com/Balchuna/painel-ecommerce-macro-br" rel="noopener" data-i18n="foot.repo">Código, SQL e Power BI no GitHub</a></p>
@@ -68,6 +70,8 @@
   <noscript><p class="noscript-aviso">Este painel precisa de JavaScript para desenhar os gráficos.</p></noscript>
 
   <script src="dados/resumo.js"></script>
+  <script src="dados/prioridades.js"></script>
+  <script src="prioridades.js"></script>
   <script src="app.js" defer></script>
 </body>
 </html>

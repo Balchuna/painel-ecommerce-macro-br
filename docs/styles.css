@@ -977,3 +977,23 @@ table.coorte td.coh-4 { background: var(--acento); color: var(--ink-sobre-acento
   .barra-topo, .filtros-linha { display: none !important; }
   .pagina { width: auto; height: auto; margin: 0; padding: var(--e-4); }
 }
+
+.barra-abas {border:none;background:transparent;gap:var(--e-2)}
+.barra-abas .aba {padding:var(--e-2) var(--e-3);font-size:var(--t-corpo)}
+.barra-abas .aba[aria-selected=true]{border-bottom:2px solid var(--acento);}
+.barra-marca strong {font-size:var(--t-titulo)}
+#p5 {display:block;height:auto;min-width:0}
+.prior {display:flex;flex-direction:column;gap:var(--e-3);height:100%;padding:var(--e-4);background:var(--surface);border:1px solid var(--border);border-radius:var(--raio-cartao);font-size:var(--t-corpo)}
+.prior h2 {font-size:var(--t-pagina)}
+.prior p {color:var(--ink-2);font-size:var(--t-rotulo)}
+.decisions {display:grid;grid-template-columns:repeat(4,1fr);gap:var(--e-3)}
+.decisions strong {display:block;font-size:var(--t-kpi)}
+.choice {display:flex;justify-content:space-between;flex-wrap:wrap;gap:var(--e-2)}
+.rank {overflow:auto;max-height:50vh;min-height:0}
+.rank table {width:100%;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums}
+.rank td,.rank th {text-align:right;border-bottom:1px solid var(--grid);padding:var(--e-2)}
+.rank th:first-child{text-align:left}
+.rank thead{position:sticky;top:0;background:var(--surface-2)}
+.rank meter{display:block;width:100%;accent-color:var(--acento)}
+.rank meter::-webkit-meter-optimum-value{background:var(--acento)}
+@media(max-width:760px){.decisions{grid-template-columns:1fr 1fr}.prior{padding:var(--e-3)}}

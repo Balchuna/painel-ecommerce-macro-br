@@ -62,6 +62,7 @@
       "tab.p2": "Logística e SLA",
       "tab.p3": "Comercial e coorte",
       "tab.p4": "Qualidade e linhagem",
+      "tab.p5": "Prioridades", "p5.title": "Onde investigar atrasos", "p5.sub": "Uma linha por pedido entregue, agrupada pela categoria principal ou UF do cliente",
       "theme.light": "Claro",
       "theme.dark": "Escuro",
       "f.todos": "Todos",
@@ -129,6 +130,7 @@
       "tab.p2": "Logistics and SLA",
       "tab.p3": "Commercial and cohorts",
       "tab.p4": "Quality and lineage",
+      "tab.p5": "Priorities", "p5.title": "Where to investigate delays", "p5.sub": "One row per delivered order, grouped by primary category or customer state",
       "theme.light": "Light",
       "theme.dark": "Dark",
       "f.todos": "All",
@@ -1741,7 +1743,7 @@
   }
 
   /* ---------- Cabeçalho, filtros, i18n e navegação ---------- */
-  const PAGES = { p1: renderP1, p2: renderP2, p3: renderP3, p4: renderP4 };
+  const PAGES = { p1: renderP1, p2: renderP2, p3: renderP3, p4: renderP4, p5: root => prioridadesPainel(root, state, isEN(), esc) };
 
   function atualizarCabecalho() {
     const p = state.page;
