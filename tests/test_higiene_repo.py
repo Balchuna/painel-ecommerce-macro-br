@@ -64,15 +64,13 @@ def test_zero_caminhos_pessoais_ou_segredos_em_arquivos_de_texto():
         assert not padrao_chave.search(texto), f"Possível token/segredo encontrado em {rel}"
 
 
-def test_readme_e_fontes_tem_atribuicoes_olist_bcb_ibge():
-    readme = RAIZ / "README.md"
-    assert readme.is_file(), "README.md ausente"
-    texto = readme.read_text(encoding="utf-8")
-    assert "## English summary" in texto or "English summary" in texto
-    assert "Olist" in texto and "CC BY-NC-SA 4.0" in texto
-    assert "Banco Central" in texto and "433" in texto and "432" in texto
-    assert "IBGE" in texto
-    assert "MIT" in texto
+def test_readmes_tem_atribuicoes_olist_bcb_ibge():
+    for nome in ("README.md", "README.pt-BR.md"):
+        readme = RAIZ / nome
+        assert readme.is_file(), f"{nome} ausente"
+        texto = readme.read_text(encoding="utf-8")
+        for trecho in ("Olist", "CC BY-NC-SA 4.0", "Banco Central", "433", "432", "IBGE", "MIT"):
+            assert trecho in texto, f"{nome} sem a atribuição: {trecho}"
 
 
 def test_padrao_bi_estrutura_arquivos_e_sem_exemplos():
@@ -122,10 +120,10 @@ def test_padrao_bi_zero_hex_fora_de_marca_e_conformidade_docs():
             achados = hex6.findall(caminho.read_text(encoding="utf-8", errors="replace"))
             assert not achados, f"Hex fora dos arquivos gerados em {rel}: {achados}"
 
-    # Conformidade .unslop-ui/taste.md em DESIGN_SPEC.md, README.md e dax/medidas.dax
+    # Conformidade .unslop-ui/taste.md em DESIGN_SPEC.md, nos READMEs e dax/medidas.dax
     palavras_proibidas = re.compile(r"\b(insights?|jornada|potencializar|alavancar|storytelling)\b", re.I)
     icones_unicode = re.compile(r"[▲▼→●✓★]")
-    for rel in ("docs/DESIGN_SPEC.md", "README.md", "dax/medidas.dax"):
+    for rel in ("docs/DESIGN_SPEC.md", "README.md", "README.pt-BR.md", "dax/medidas.dax"):
         texto = (RAIZ / rel).read_text(encoding="utf-8")
         sem_imgs = re.sub(r"!\[", "[", texto)
         assert not palavras_proibidas.search(texto), f"Palavra proibida em {rel}: {palavras_proibidas.findall(texto)}"
